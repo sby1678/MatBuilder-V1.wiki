@@ -1,4 +1,4 @@
-# Timings
+
 All the timings done for bigBulk.nbulk(8). nprim denotes number of primitive cells used in creation of the surface. maxMillerIndex = 4
 
 * nprim = 5, nlayer = 18.5: 36m 12s
